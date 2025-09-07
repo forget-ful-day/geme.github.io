@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Работа на заводе в Китае и Корее</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-industry"></i> Работа на заводе</h1>
+            <div class="stats">
+                <div class="money"><i class="fas fa-coins"></i> Деньги: <span id="money">100</span> <span id="currency">¥</span></div>
+                <div class="energy"><i class="fas fa-battery-full"></i> Энергия: <span id="energy">100</span></div>
+                <div class="level"><i class="fas fa-chart-line"></i> Уровень: <span id="level">1</span></div>
+                <div class="xp"><i class="fas fa-star"></i> Опыт: <span id="xp">0</span>/<span id="nextLevelXp">100</span></div>
+            </div>
+        </header>
+
+        <div class="location-background" id="location-background">
+            <div class="location-overlay"></div>
+            <div class="workers-container" id="workers-container">
+                <!-- Workers will be added here -->
+            </div>
+        </div>
+
+        <main>
+            <div class="country-select">
+                <button class="country-btn active" data-country="china">
+                    <i class="fas fa-dragon"></i> Китай
+                </button>
+                <button class="country-btn" data-country="korea">
+                    <i class="fas fa-compass"></i> Корея
+                </button>
+            </div>
+
+            <div class="work-options">
+                <h2><i class="fas fa-briefcase"></i> Выберите работу:</h2>
+                <div class="jobs" id="jobs">
+                    <!-- Jobs will be loaded here based on country -->
+                </div>
+            </div>
+
+            <div class="upgrades">
+                <h2><i class="fas fa-cogs"></i> Улучшения:</h2>
+                <div class="upgrades-list" id="upgrades">
+                    <!-- Upgrades will be loaded here -->
+                </div>
+            </div>
+
+            <div class="achievements">
+                <h2><i class="fas fa-trophy"></i> Достижения:</h2>
+                <div class="achievements-list" id="achievements">
+                    <!-- Achievements will be loaded here -->
+                </div>
+            </div>
+
+            <div class="event-notification" id="event-notification">
+                <div class="event-content" id="event-content"></div>
+            </div>
+        </main>
+
+        <div class="work-animation" id="work-animation">
+            <div class="animation-content" id="animation-content"></div>
+        </div>
+    </div>
+
+    <audio id="bg-music" loop>
+        <source src="" type="audio/mpeg">
+    </audio>
+    <audio id="work-sound">
+        <source src="" type="audio/mpeg">
+    </audio>
+    <audio id="complete-sound">
+        <source src="" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
